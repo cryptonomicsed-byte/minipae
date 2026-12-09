@@ -39,6 +39,7 @@ per the locked plan).
 | `mem/phone/*`   | agent-phone identity binding, voicemail    | planned  |
 | `mem/card/*`    | Per-card agent memory (agent-voice CardMemory; `mem/card/<card-id>/<key>`) | active |
 | `mem/decision/*` | Trading decisions + input/outcome refs (`decisions.py`, `decision_record/1`; flag MINIPAE_DECISIONS_ENABLED) | active (flag off) |
+| `mem/sid/*`     | SID memory adapters (sid-memory-adapters; `mem/sid/<sid_id>/*`): sealed pointers only, never memory contents | planned |
 
 ## Which implementation to use
 
