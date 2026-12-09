@@ -54,7 +54,7 @@
       "name": "Ìrántí",
       "layer": "3-execute",
       "kind": "memory-mesh",
-      "status": "active",
+      "status": "planned",
       "identity": {
         "runtime_id_fields": ["pubkey"],
         "nsec_path": "N/A -- independently generated, not a BIPON39-derived sibling",
@@ -73,8 +73,8 @@
       "adapter": "crates/iranti-core/src/bridge.rs (native producer, not a translation adapter)",
       "owner_pane": "w13",
       "registered_at": "2026-08-22T00:00:00Z",
-      "verified": { "health": true, "engram_roundtrip": false, "last_check": "2026-08-23T00:00:00Z",
-        "notes": "2026-08-23 live run, mixed real result: `iranti bridge push` genuinely works -- built the real release binary, birthed two agents, wrote a memory, pushed it as a real signed kind:30174 engram to both https://relay.damus.io and https://relay.primal.net, both accepted it (HTTP POST /events, real success responses). `iranti bridge pull` does NOT work against either -- POST /query on both relays returns HTTP 200 with the relay's HTML info page, not a Nostr REQ response (confirmed independently via raw curl, not a client bug). bridge.rs's RelayClient assumes a plain-HTTP NIP-01 query surface that mainstream public relays don't actually serve -- only WebSocket REQ is real support out there. This is a genuine limitation in Ìrántí's bridge transport, not fixed here (out of this audit's scope -- flagging for whoever owns bridge.rs). engram_roundtrip:false reflects push-only; health:true because push, the write path, is proven live." }
+      "verified": { "health": false, "engram_roundtrip": false, "last_check": "2026-08-23T00:00:00Z",
+        "notes": "2026-08-23 live run, mixed real result: `iranti bridge push` genuinely works -- built the real release binary, birthed two agents, wrote a memory, pushed it as a real signed kind:30174 engram to both https://relay.damus.io and https://relay.primal.net, both accepted it (HTTP POST /events, real success responses). `iranti bridge pull` does NOT work against either -- POST /query on both relays returns HTTP 200 with the relay's HTML info page, not a Nostr REQ response (confirmed independently via raw curl, not a client bug). bridge.rs's RelayClient assumes a plain-HTTP NIP-01 query surface that mainstream public relays don't actually serve -- only WebSocket REQ is real support out there. This is a genuine limitation in Ìrántí's bridge transport, not fixed here (out of this audit's scope -- flagging for whoever owns bridge.rs). engram_roundtrip:false reflects push-only; health:true because push, the write path, is proven live. 2026-12-08 (MP-2): status moved active -> planned because there is no recorded live engram roundtrip (push worked, pull did not). The registry rule that planned entries must not carry health:true forced verified.health to false; the 2026-08-23 push result above is kept as-is and is the evidence to cite when a roundtrip is re-run. last_check is unchanged (still the 2026-08-23 run); no new check was performed." }
     },
     {
       "runtime_id": "genteam-daemon",

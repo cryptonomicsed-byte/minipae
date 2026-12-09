@@ -33,7 +33,7 @@ per the locked plan).
 | `mem/mycelium/*`| Mycelium stigmergic traces and findings    | active   |
 | `mem/waggle/*`  | Waggle field signals (Agentic)             | planned  |
 | `mem/omokoda/*` | Omo-Koda2 GlyphIndex bridge (omokoda_adapter.py) | active |
-| `mem/iranti/*`  | Ìrántí native memory mesh (bridge.rs)      | active   |
+| `mem/iranti/*`  | Ìrántí native memory mesh (bridge.rs)      | planned  |
 | `mem/loom/*`    | Loom agent-collaboration pool              | planned  |
 | `mem/triune/*`  | Triune-Memory orchestrator phase state     | planned  |
 | `mem/phone/*`   | agent-phone identity binding, voicemail    | planned  |
